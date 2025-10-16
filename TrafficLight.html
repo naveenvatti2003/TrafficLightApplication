@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        height: 100vh;
+        background-color: burlywood;
+    }
+    .heading{
+        text-align: center;
+        padding: 50px;
+        font-family: "Roboto";
+        font-weight: 800;
+    }
+    .subcontainer{
+        display: flex;
+        justify-content: center;
+        align-content: center;
+    }
+    .mini-class{
+        display: flex;
+        flex-direction: column;
+    }
+    .stopbutton{
+        width: 90px;
+        height: 60px;
+        border-radius: 10px;
+        border-width: 3px;
+        margin: 5px;
+    }
+    .light-class{
+        height: 300px;
+        width: 120px;
+        background-color: #1f1d41;
+        margin-bottom: 20px;
+        border-radius: 40px;
+
+    }
+    .bulb{
+        width: 50px;
+        height: 50px;
+        border-radius: 50px;
+        background-color: #4b5069;
+        margin: 30px;
+    }
+
+</style>
+<body>
+    <div class="container">
+        <h1 class="heading">Traffic Light</h1>
+        <div class="subcontainer">
+            <div class="mini-class">
+                <button id= "stopButton" class="stopbutton" onclick="stopbutton()">Stop</button>
+                <button id= "startButton" class="stopbutton" onclick="startbutton()">Start</button>
+                <button id= "goButton" class="stopbutton" onclick="gobutton()">Go</button>
+            </div>
+            <div class="light-class">
+                <div id="stopLigth" class="bulb"></div>
+                <div id="startLigth" class="bulb"></div>
+                <div id="goLigth" class="bulb"></div>
+            </div>
+
+        </div>
+
+    </div>
+    <script src="TrafficLight.js"></script>
+</body>
+</html>
